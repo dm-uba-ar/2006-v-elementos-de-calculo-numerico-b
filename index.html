@@ -1,0 +1,442 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=FrontPage.Editor.Document>
+<meta name=Generator content="Microsoft FrontPage 5.0">
+<meta name=Originator content="Microsoft Word 10">
+<link rel=Edit-Time-Data href="index_archivos/editdata.mso">
+<title>Elemntos de calculo numerico (b)</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Fabiana krongold</o:Author>
+  <o:LastAuthor>Fabiana krongold</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>3</o:TotalTime>
+  <o:Created>2006-04-06T16:20:00Z</o:Created>
+  <o:LastSaved>2006-04-06T16:23:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>198</o:Words>
+  <o:Characters>1092</o:Characters>
+  <o:Lines>9</o:Lines>
+  <o:Paragraphs>2</o:Paragraphs>
+  <o:CharactersWithSpaces>1288</o:CharactersWithSpaces>
+  <o:Version>10.6626</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:HyphenationZone>21</w:HyphenationZone>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--table.C5
+	{-moz-background-clip: initial;
+	-moz-background-origin: initial;
+	-moz-background-inline-policy: initial;
+	background-attachment:scroll;
+	background-position-x:0%;
+	background-position-y:50%;}
+td.C4
+	{-moz-background-clip: initial;
+	-moz-background-origin: initial;
+	-moz-background-inline-policy: initial;
+	background-attachment:scroll;
+	background-position-x:0%;
+	background-position-y:50%;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:2;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:0 268435456 0 0 -2147483648 0;}
+@font-face
+	{font-family:Verdana;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 0 0 0 415 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman"; margin-left:0cm; margin-right:0cm; margin-top:0cm}
+a:link, span.MsoHyperlink
+	{color:#009191;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:#999966;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.c25, li.c25, div.c25
+	{mso-style-name:c25;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	text-align:justify;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.c24, li.c24, div.c24
+	{mso-style-name:c24;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:36.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	font-style:italic;}
+p.c21, li.c21, div.c21
+	{mso-style-name:c21;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.c19, li.c19, div.c19
+	{mso-style-name:c19;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	text-align:justify;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	font-weight:bold;}
+p.c17, li.c17, div.c17
+	{mso-style-name:c17;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	text-align:center;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.c14, li.c14, div.c14
+	{mso-style-name:c14;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";}
+p.c9, li.c9, div.c9
+	{mso-style-name:c9;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";}
+p.c7, li.c7, div.c7
+	{mso-style-name:c7;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	font-style:italic;}
+p.c3, li.c3, div.c3
+	{mso-style-name:c3;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+span.c23
+	{mso-style-name:c23;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Verdana;
+	mso-ascii-font-family:Verdana;
+	mso-hansi-font-family:Verdana;}
+span.c22
+	{mso-style-name:c22;
+	mso-ansi-font-size:9.5pt;
+	mso-bidi-font-size:9.5pt;}
+span.c20
+	{mso-style-name:c20;
+	mso-ansi-font-size:14.5pt;
+	mso-bidi-font-size:14.5pt;}
+span.c16
+	{mso-style-name:c16;
+	mso-ansi-font-size:18.0pt;
+	mso-bidi-font-size:18.0pt;
+	font-family:Verdana;
+	mso-ascii-font-family:Verdana;
+	mso-hansi-font-family:Verdana;}
+span.c15
+	{mso-style-name:c15;
+	color:white;}
+span.c12
+	{mso-style-name:c12;
+	font-family:Verdana;
+	mso-ascii-font-family:Verdana;
+	mso-hansi-font-family:Verdana;}
+span.c11
+	{mso-style-name:c11;
+	font-family:Verdana;
+	mso-ascii-font-family:Verdana;
+	mso-hansi-font-family:Verdana;}
+span.c8
+	{mso-style-name:c8;
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;}
+span.c6
+	{mso-style-name:c6;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;}
+span.c2
+	{mso-style-name:c2;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	color:windowtext;}
+span.c1
+	{mso-style-name:c1;
+	color:white;}
+p.msonormalc3, li.msonormalc3, div.msonormalc3
+	{mso-style-name:"msonormal c3";
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:606472909;
+	mso-list-template-ids:562850136;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman"}
+</style>
+<![endif]-->
+<meta name="Microsoft Border" content=none>
+<!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor=white background="_themes/geometria/ztile1w.gif" lang=ES
+link="#009191" vlink="#999966" style='tab-interval:35.4pt'>
+
+<div class=Section1 style="border-style: solid; border-width: 1; padding-left: 4; padding-right: 4; padding-top: 1; padding-bottom: 1">
+
+<table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 width="100%"
+ style='width:100.0%;mso-cellspacing:0cm;mso-padding-alt:0cm 0cm 0cm 0cm'>
+ <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes'>
+  <td style='padding:0cm 0cm 0cm 0cm'>
+  <div>
+  <table class=MsoNormalTable border=0 cellpadding=0 width="100%"
+   style='width:100.0%;mso-cellspacing:1.5pt;background:#666666;mso-padding-alt:
+   0cm 0cm 0cm 0cm'>
+   <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes'>
+    <td width="100%" style='width:100.0%;border:inset #CCCCCC 1.0pt;mso-border-alt:
+    inset #CCCCCC .75pt;background:#004040;padding:3.0pt 3.0pt 3.0pt 3.0pt'>
+    <p class=msonormalc3><span class=c2><span style='font-size:10.0pt'><a
+    href="http://www.dm.uba.ar/"><span class=c1><b>DEPARTAMENTO DE MATEMATICA -
+    FCEyN - UBA</b></span></a></span></span> </p>
+    </td>
+   </tr>
+  </table>
+  <p class=c9><span class=c8><span style='font-size:16.0pt'>Elementos de
+  Calculo Númerico (B)</span></span> <span class=c6><b><i><span
+  style='mso-ansi-font-size:12.0pt;mso-bidi-font-size:12.0pt'>Curso de
+  verano&nbsp; 2006</span></i></b></span><b><i> </i></b></p>
+  <p class=c9>&nbsp;</p>
+  </div>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='color:black;display:none;mso-hide:all'><o:p>&nbsp;</o:p></span></p>
+
+<table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 width=980
+ style='width:735.35pt;mso-cellspacing:0cm;mso-padding-alt:0cm 0cm 0cm 0cm'>
+ <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes;height:374.45pt'>
+  <td width=980 valign=top style='width:735.35pt;padding:0cm 0cm 0cm 0cm;
+  height:374.45pt'>
+  <p class=c14><img border=0 width=877 height=10 id="_x0000_i1025"
+  src="_themes/geometria/modrule.gif"></p>
+  <table class=MsoNormalTable border=0 cellpadding=0
+   style='width:32%;mso-cellspacing:1.5pt;margin-left:.05pt;background:#DA410E'>
+   <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes;height:21.85pt'>
+    <td style='width:99%;padding:.75pt;
+    height:21.85pt'>
+    <p class=c17><span class=c15>&nbsp;</span><span style='color:white'> </span><span
+    class=c16><span style='font-size:18.0pt;color:white'>Avisos y Novedades</span></span><span
+    class=c15>&nbsp;</span> </p>
+    </td>
+   </tr>
+  </table>
+  <blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+  <p class=c14><span class=c11><b><u><span style='font-size:13.5pt'>Revisión de 
+  notas de los finales del
+  27 de marzo</span></u><i>&nbsp;&nbsp; </i></b></span></p>
+  <blockquote>
+    <blockquote>
+      <blockquote>
+        <blockquote>
+          <blockquote>
+            <blockquote>
+              <div style="border-style: double; border-width: 3">
+  <p class=c14 align="center"><span class=c11><b>Miércoles 12 de abril, Aula 6,&nbsp; 
+  Pab<i> I.</i></b></span></p>
+              </div>
+            </blockquote>
+          </blockquote>
+        </blockquote>
+      </blockquote>
+    </blockquote>
+    <ul>
+      <li>
+      <p align="left"><span class=c11>Alumnos que <b>no</b> la aprobaron en el 
+      curso de verano del 2006&nbsp;&nbsp;&nbsp;&nbsp; <b><i>10:30 a 11:30</i></b></span></li>
+      <li><span class=c11><font size="3">Alumnos del curso de verno del 2006</font><b><i><font size="3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+      12:00 a 13:00</font></i></b></span></li>
+    </ul>
+  </blockquote>
+  <p class=c14>&nbsp;</p>
+  </blockquote>
+  <p class=c14>
+  <img border=0 width=862 height=10 id="_x0000_i1028"
+  src="_themes/geometria/modrule.gif"></p>
+  <blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+  <p class=c14><span class=c11><b><a href="ver_06_final.pdf">Modalidad del
+  Final </a><a href="ver_06_final.pdf"><span style='text-decoration:none;
+  text-underline:none'>(Lista de temas)</span></a></b></span></p>
+  <p class=c14><span class=c11><b><u>Fecha de finales de Abril</u>&nbsp;&nbsp; </b></span></p>
+  <ul type=disc>
+   <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+       auto;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt'><span
+       style='font-family:Verdana'>Inscripción: del 10 al 12 de abril <br>
+       en el Departamento de Matemática, Pab. I. </span></li>
+   <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+       auto;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt'><span
+       style='font-family:Verdana'>Semana de exámenes: desde 17 al 21 de abril.</span></li>
+  </ul>
+  <p style='margin-top:5.95pt;margin-right:0cm;margin-bottom:0cm;margin-left:
+  0cm;margin-bottom:.0001pt'><span class=c11><b><a
+  href="http://www.dm.uba.ar/calend06.html">Otras fechas de final</a></b></span></p>
+  </blockquote>
+  <p style='margin-top:5.95pt;margin-right:0cm;margin-bottom:0cm;margin-left:
+  0cm;margin-bottom:.0001pt'><img border=0 width=862 height=10 id="_x0000_i1026"
+  src="_themes/geometria/modrule.gif"></p>
+  <blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+  <p><font face="Verdana" size="4"> <span class=c6><b>
+  <span
+  style='mso-ansi-font-size:12.0pt;mso-bidi-font-size:12.0pt; text-decoration:underline'>Curso de
+  verano&nbsp; 2006</span></b></span></font></p>
+  <blockquote>
+  <p><span class=c11><b><u><a href="Aprobados.txt">Lista de Aprobados</a></u></b>
+  (<b>No olvidar llenar la encuesta docente!)</b></span></p>
+  <p><span class=c11><b><u>Firma de libretas y entrega de parciales no
+  retirados: </u></b></span></p>
+  <blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+  <blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+  <p style='margin-top:5.95pt;margin-right:0cm;margin-bottom:0cm;margin-left:
+  0cm;margin-bottom:.0001pt'><span class=c11>Martes y Jueves, 14 a 16hs, Aula
+  8&nbsp; Pab I</span></p>
+  </blockquote>
+  </blockquote>
+  </blockquote>
+  </blockquote>
+  <p style='margin-top:5.95pt;margin-right:0cm;margin-bottom:0cm;margin-left:
+  0cm;margin-bottom:.0001pt'>&nbsp;</p>
+  <p class=c14>&nbsp;<img border=0 width=875 height=10 id="_x0000_i1027"
+  src="_themes/geometria/modrule.gif"></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes;height:374.45pt'>
+  <td width=980 valign=top style='width:735.35pt;padding:0cm 0cm 0cm 0cm;
+  height:374.45pt'>
+  &nbsp;</td>
+ </tr>
+</table>
+
+<p><span style='color:black'>&nbsp;<o:p></o:p></span></p>
+
+</div>
+
+</body>
+
+</html>
